@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  School-style multiple-choice math (like classroom quizzes).
+  Bands: grades-3-4, grades-4-5, grades-6-7 — match the grade picker in the app.
+  minTier / maxTier: which streak difficulty levels (0–4) may show this item.
+-->
+<mathBank>
+  <band id="grades-3-4">
+    <q skill="addition" label="Addition" minTier="0" maxTier="4" explain="28 + 35: add ones (8+5=13), carry 1; tens 2+3+1=6 → 63.">
+      <prompt>What is 28 + 35?</prompt>
+      <answer>63</answer>
+      <distractor>53</distractor>
+      <distractor>62</distractor>
+      <distractor>73</distractor>
+    </q>
+    <q skill="addition" label="Addition" minTier="0" maxTier="2" explain="17 + 24 = 41 (ten and ones).">
+      <prompt>What is 17 + 24?</prompt>
+      <answer>41</answer>
+      <distractor>31</distractor>
+      <distractor>40</distractor>
+      <distractor>51</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="4" explain="Start at 72, take away 28 → 44.">
+      <prompt>What is 72 − 28?</prompt>
+      <answer>44</answer>
+      <distractor>54</distractor>
+      <distractor>43</distractor>
+      <distractor>56</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="2" explain="65 − 19 = 46.">
+      <prompt>What is 65 − 19?</prompt>
+      <answer>46</answer>
+      <distractor>56</distractor>
+      <distractor>45</distractor>
+      <distractor>54</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="4" explain="6 × 7 means 6 groups of 7 = 42.">
+      <prompt>What is 6 × 7?</prompt>
+      <answer>42</answer>
+      <distractor>36</distractor>
+      <distractor>48</distractor>
+      <distractor>49</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="2" explain="4 × 8 = 32.">
+      <prompt>What is 4 × 8?</prompt>
+      <answer>32</answer>
+      <distractor>28</distractor>
+      <distractor>36</distractor>
+      <distractor>24</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="4" explain="Sara has 34 and gets 18 more: 34 + 18 = 52.">
+      <prompt>Sara has 34 stickers. Ramis gives her 18 more. How many stickers does Sara have now?</prompt>
+      <answer>52</answer>
+      <distractor>42</distractor>
+      <distractor>51</distractor>
+      <distractor>62</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="3" explain="Safia had 50, used 23: 50 − 23 = 27.">
+      <prompt>Safia had 50 paper squares. She used 23 for art. How many are left?</prompt>
+      <answer>27</answer>
+      <distractor>37</distractor>
+      <distractor>26</distractor>
+      <distractor>33</distractor>
+    </q>
+    <q skill="pattern" label="Patterns" minTier="0" maxTier="4" explain="Each step adds 5: 15 + 5 = 20.">
+      <prompt>What number comes next? 5, 10, 15, ?</prompt>
+      <answer>20</answer>
+      <distractor>18</distractor>
+      <distractor>25</distractor>
+      <distractor>16</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="2" maxTier="4" explain="9 × 6 = 54.">
+      <prompt>What is 9 × 6?</prompt>
+      <answer>54</answer>
+      <distractor>45</distractor>
+      <distractor>56</distractor>
+      <distractor>63</distractor>
+    </q>
+  </band>
+
+  <band id="grades-4-5">
+    <q skill="addition" label="Addition" minTier="0" maxTier="4" explain="456 + 287: add columns with carrying → 743.">
+      <prompt>What is 456 + 287?</prompt>
+      <answer>743</answer>
+      <distractor>733</distractor>
+      <distractor>742</distractor>
+      <distractor>753</distractor>
+    </q>
+    <q skill="addition" label="Addition" minTier="0" maxTier="2" explain="189 + 376 = 565.">
+      <prompt>What is 189 + 376?</prompt>
+      <answer>565</answer>
+      <distractor>555</distractor>
+      <distractor>564</distractor>
+      <distractor>575</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="4" explain="902 − 375 = 527.">
+      <prompt>What is 902 − 375?</prompt>
+      <answer>527</answer>
+      <distractor>537</distractor>
+      <distractor>526</distractor>
+      <distractor>617</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="2" explain="612 − 248 = 364.">
+      <prompt>What is 612 − 248?</prompt>
+      <answer>364</answer>
+      <distractor>374</distractor>
+      <distractor>363</distractor>
+      <distractor>454</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="4" explain="12 × 8 = 96.">
+      <prompt>What is 12 × 8?</prompt>
+      <answer>96</answer>
+      <distractor>84</distractor>
+      <distractor>98</distractor>
+      <distractor>88</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="3" explain="15 × 6 = 90.">
+      <prompt>What is 15 × 6?</prompt>
+      <answer>90</answer>
+      <distractor>80</distractor>
+      <distractor>96</distractor>
+      <distractor>72</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="4" explain="27 rows × 14 chairs = 378.">
+      <prompt>There are 27 rows with 14 chairs in each row in the gym. How many chairs in total?</prompt>
+      <answer>378</answer>
+      <distractor>368</distractor>
+      <distractor>387</distractor>
+      <distractor>288</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="3" explain="Ramis walks 125 + 118 = 243 blocks.">
+      <prompt>Ramis walks 125 blocks to school and 118 blocks home. How many blocks in total?</prompt>
+      <answer>243</answer>
+      <distractor>233</distractor>
+      <distractor>242</distractor>
+      <distractor>253</distractor>
+    </q>
+    <q skill="pattern" label="Patterns" minTier="0" maxTier="4" explain="Each step adds 12: 48 + 12 = 60.">
+      <prompt>What number comes next? 12, 24, 36, 48, ?</prompt>
+      <answer>60</answer>
+      <distractor>58</distractor>
+      <distractor>72</distractor>
+      <distractor>54</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="2" maxTier="4" explain="24 × 5 = 120.">
+      <prompt>What is 24 × 5?</prompt>
+      <answer>120</answer>
+      <distractor>100</distractor>
+      <distractor>125</distractor>
+      <distractor>96</distractor>
+    </q>
+  </band>
+
+  <band id="grades-6-7">
+    <q skill="addition" label="Addition" minTier="0" maxTier="4" explain="4,582 + 3,749 = 8,331.">
+      <prompt>What is 4,582 + 3,749?</prompt>
+      <answer>8331</answer>
+      <distractor>8231</distractor>
+      <distractor>8321</distractor>
+      <distractor>8431</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="4" explain="10,000 − 3,876 = 6,124.">
+      <prompt>What is 10,000 − 3,876?</prompt>
+      <answer>6124</answer>
+      <distractor>6224</distractor>
+      <distractor>6114</distractor>
+      <distractor>6024</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="4" explain="48 × 25 = 1,200 (48 × 100 ÷ 4).">
+      <prompt>What is 48 × 25?</prompt>
+      <answer>1200</answer>
+      <distractor>1000</distractor>
+      <distractor>1225</distractor>
+      <distractor>960</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="0" maxTier="3" explain="36 × 14 = 504.">
+      <prompt>What is 36 × 14?</prompt>
+      <answer>504</answer>
+      <distractor>494</distractor>
+      <distractor>514</distractor>
+      <distractor>486</distractor>
+    </q>
+    <q skill="multiplication" label="Multiplication" minTier="2" maxTier="4" explain="125 × 16 = 2,000.">
+      <prompt>What is 125 × 16?</prompt>
+      <answer>2000</answer>
+      <distractor>1900</distractor>
+      <distractor>2016</distractor>
+      <distractor>1875</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="4" explain="Sara reads 42 pages × 8 days = 336 pages.">
+      <prompt>Sara reads 42 pages every day for 8 days. How many pages does she read in all?</prompt>
+      <answer>336</answer>
+      <distractor>326</distractor>
+      <distractor>344</distractor>
+      <distractor>320</distractor>
+    </q>
+    <q skill="word_problem" label="Word problem" minTier="0" maxTier="3" explain="Total 450, after 176 sold: 450 − 176 = 274.">
+      <prompt>A fair had 450 tickets printed. They sold 176 on Monday. How many tickets are left?</prompt>
+      <answer>274</answer>
+      <distractor>264</distractor>
+      <distractor>284</distractor>
+      <distractor>374</distractor>
+    </q>
+    <q skill="pattern" label="Patterns" minTier="0" maxTier="4" explain="Each term × 2: 32 × 2 = 64.">
+      <prompt>What number comes next? 4, 8, 16, 32, ?</prompt>
+      <answer>64</answer>
+      <distractor>48</distractor>
+      <distractor>56</distractor>
+      <distractor>72</distractor>
+    </q>
+    <q skill="subtraction" label="Subtraction" minTier="0" maxTier="2" explain="8,045 − 2,198 = 5,847.">
+      <prompt>What is 8,045 − 2,198?</prompt>
+      <answer>5847</answer>
+      <distractor>5947</distractor>
+      <distractor>5837</distractor>
+      <distractor>5747</distractor>
+    </q>
+    <q skill="addition" label="Addition" minTier="2" maxTier="4" explain="12,908 + 9,877 = 22,785.">
+      <prompt>What is 12,908 + 9,877?</prompt>
+      <answer>22785</answer>
+      <distractor>22685</distractor>
+      <distractor>22775</distractor>
+      <distractor>22885</distractor>
+    </q>
+  </band>
+</mathBank>
